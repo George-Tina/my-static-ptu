@@ -5,7 +5,122 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Personal Website</title>
+
+    <style>
+        /* General Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fc;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        h1 {
+            background: linear-gradient(135deg, #007bff, #004aad);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 36px;
+        }
+
+        /* Main Content */
+        body > p {
+            text-align: center;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+        h2 {
+            color: #007bff;
+            margin: 25px 0 10px;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 8px;
+        }
+
+        h2, h2 + p, ul {
+            margin-left: 10%;
+            margin-right: 10%;
+        }
+
+        h2 + p {
+            margin-bottom: 20px;
+        }
+
+        /* Skills List */
+        ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+
+        li {
+            background-color: white;
+            color: #007bff;
+            padding: 12px 25px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        li:hover {
+            background-color: #007bff;
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        /* Contact Section */
+        h2:last-of-type + p {
+            margin-bottom: 30px;
+        }
+
+        /* Horizontal Line */
+        hr {
+            border: none;
+            height: 2px;
+            background-color: #ddd;
+            margin-top: 30px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 28px;
+            }
+
+            h2, h2 + p, ul {
+                margin-left: 5%;
+                margin-right: 5%;
+            }
+
+            ul {
+                gap: 10px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <h1>Welcome to My Website</h1>
